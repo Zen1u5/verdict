@@ -40,7 +40,6 @@ public final class Verdict extends JavaPlugin implements Listener {
         verdictKey = new NamespacedKey(this, "verdict_crossbow");
         slowKey = new NamespacedKey(this, "verdict_slow");
 
-        saveDefaultConfig();
         loadCooldowns();
 
         getServer().getPluginManager().registerEvents(this, this);
